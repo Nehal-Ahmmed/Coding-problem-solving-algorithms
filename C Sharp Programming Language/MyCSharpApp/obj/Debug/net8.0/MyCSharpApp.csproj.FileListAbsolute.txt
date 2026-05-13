@@ -1,0 +1,14 @@
+D:\Desktop\C# Programs\MyCSharpApp\bin\Debug\net8.0\MyCSharpApp.exe
+D:\Desktop\C# Programs\MyCSharpApp\bin\Debug\net8.0\MyCSharpApp.deps.json
+D:\Desktop\C# Programs\MyCSharpApp\bin\Debug\net8.0\MyCSharpApp.runtimeconfig.json
+D:\Desktop\C# Programs\MyCSharpApp\bin\Debug\net8.0\MyCSharpApp.dll
+D:\Desktop\C# Programs\MyCSharpApp\bin\Debug\net8.0\MyCSharpApp.pdb
+D:\Desktop\C# Programs\MyCSharpApp\obj\Debug\net8.0\MyCSharpApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\C# Programs\MyCSharpApp\obj\Debug\net8.0\MyCSharpApp.AssemblyInfoInputs.cache
+D:\Desktop\C# Programs\MyCSharpApp\obj\Debug\net8.0\MyCSharpApp.AssemblyInfo.cs
+D:\Desktop\C# Programs\MyCSharpApp\obj\Debug\net8.0\MyCSharpApp.csproj.CoreCompileInputs.cache
+D:\Desktop\C# Programs\MyCSharpApp\obj\Debug\net8.0\MyCSharpApp.dll
+D:\Desktop\C# Programs\MyCSharpApp\obj\Debug\net8.0\refint\MyCSharpApp.dll
+D:\Desktop\C# Programs\MyCSharpApp\obj\Debug\net8.0\MyCSharpApp.pdb
+D:\Desktop\C# Programs\MyCSharpApp\obj\Debug\net8.0\MyCSharpApp.genruntimeconfig.cache
+D:\Desktop\C# Programs\MyCSharpApp\obj\Debug\net8.0\ref\MyCSharpApp.dll

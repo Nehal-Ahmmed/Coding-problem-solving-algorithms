@@ -1,0 +1,7 @@
+ The Modern, Shortcut Way (Object Initialization):
+ Your code uses a powerful C# feature. 
+ Notice that the Person class only has properties ({ get; set; }) and no explicit constructor.
+
+Person person = new Person { Name = "Alice", Age = 30 };
+
+###getter setter is not mandatory.

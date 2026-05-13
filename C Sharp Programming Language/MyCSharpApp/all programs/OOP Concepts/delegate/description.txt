@@ -1,0 +1,57 @@
+Description:
+
+A delegate is a special type of variable that doesn't hold data but holds the reference of a method.
+
+It works two =>
+   1. Works as "Method Variable" -> storing the address of one or multiple methods
+   2. "Blueprint of a method" -> it tells the return type and parameters of a method
+
+How to Use a Delegate: Step-by-Step:
+ Step 1: Declare the Delegate Type:
+
+    delegate void Calculator(int a, int b);
+
+ First, you define the blueprint for what kind of methods this delegate can point to.
+ This line says: "The Calculator delegate can point to any method that returns void and takes two int parameters."
+
+ Step 2: Create Methods That Match the Blueprint:
+
+   public static void add(int x, int y){
+      Console.WriteLine(x+y);
+   }
+
+   public static void mul(int x, int y){
+      Console.WriteLine(x*y);
+   }
+
+ Both Add and Mul match the void return type and (int, int) parameters.
+
+ step 3: create a delegate instance and use it:
+
+   static void Main(){
+      Calculator calc= new Calculator(add);
+      calc(5,6); //print 11
+      calc = mul;
+      calc(5,6); //print 30
+      calc=calc+add;
+      calc(5,6); //print 30 \n 11
+   }
+
+
+###special types##
+1. Multicast delegate: delegate an point to Multiple methods.
+   calc += mul;
+   calc -= mul;
+Key Use Case: This is the foundation of events in C#. When a button is clicked, 
+a multicast delegate invokes all the methods that have subscribed to that click event.
+
+
+2. Anonymus delegate: (Methods Without a Name)
+ Sometimes writing a full method name is too much work for 
+ a simple task. Anonymous delegates let you define the method's 
+ code directly where you assign it to the delegate.
+   
+3. Lambda Expressions (Anonymous Delegates on Steroids)
+ Lambda expressions are a shorter, more powerful way to write anonymous delegates. 
+ They use the => operator (often called the "goes to" operator).
+ 

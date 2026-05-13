@@ -1,0 +1,8 @@
+nameSpace 1 : 
+ You need using System.Collections.Generic; 
+ whenever you want to use modern, safe, and efficient data structures 
+ like List<T>, Dictionary<TKey, TValue>, etc. 
+ It is one of the most commonly used namespaces 
+ in almost every C# application.
+
+nameSpace 2 :
